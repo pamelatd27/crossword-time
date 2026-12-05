@@ -14,3 +14,19 @@
   .game-preview img { width: 195px; }
   .app { gap: 20px; }
 }
+
+.app-welcome {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: clamp(16px, 3vw, 36px) 16px 32px;
+  background: #fcf7e9;
+}
+.app-welcome h1 { margin: 0; width: min(100%, 540px); }
+.app-welcome h1 img { width: 100%; height: auto; display: block; }
+.app-welcome .button { margin: 0; font-weight: 700; }
+.app-welcome .download { background: #f1b032; color: #312817; }
+.app-welcome .game-preview img { width: clamp(195px, 50vw, 240px); }
+.puzzle-nav { padding: 16px; border-block: 1px solid #ded7c7; }
+.puzzle-nav nav { justify-content: center; }
