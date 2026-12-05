@@ -1,5 +1,16 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="google-site-verification" content="83B9FJOYFHUvs3pi4jQldd9Obh3EMzNsBaev72ofaCw" /><meta name="google-site-verification" content="BLBdCy8ZTlw48xJyDxrg6_tNKLEGt55DXqDgN9HiVhc" /><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f1e6"><meta name="description" content="Play free mini crossword puzzles online and learn English vocabulary with Crossword Time."><link rel="canonical" href="https://crossword-time.pamelatd27.workers.dev/"><link rel="icon" type="image/webp" href="/assets/crossword-time-icon.webp"><title>Crossword Time | Free Crossword Puzzles & English Words</title><meta property="og:title" content="Crossword Time — Play and Learn"><meta property="og:description" content="Free crosswords and English vocabulary practice."><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="google-site-verification" content="83B9FJOYFHUvs3pi4jQldd9Obh3EMzNsBaev72ofaCw" /><meta name="google-site-verification" content="BLBdCy8ZTlw48xJyDxrg6_tNKLEGt55DXqDgN9HiVhc" /><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f1e6"><meta name="description" content="Play free mini crossword puzzles online and learn English vocabulary with Crossword Time."><link rel="canonical" href="https://crossword-time.pamelatd27.workers.dev/"><link rel="icon" type="image/webp" href="/assets/crossword-time-icon.webp"><title>Crossword Time | Free Crossword Puzzles & English Words</title><meta property="og:title" content="Crossword Time — Play and Learn"><meta property="og:description" content="Free crosswords and English vocabulary practice."><link rel="stylesheet" href="/style.css"><script>
+  // Keep the banner first on entry or refresh, while allowing direct puzzle links.
+  const navigation = performance.getEntriesByType("navigation")[0];
+  if (navigation?.type === "reload" && location.hash) {
+    history.replaceState(history.state, "", location.pathname + location.search);
+  }
+  if (!location.hash && navigation?.type !== "back_forward") {
+    history.scrollRestoration = "manual";
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+</script>
+<script src="/app.js" defer></script></head>
 <body><main>
 <section class="app-welcome" aria-label="Crossword Time for Android">
   <h1><img src="/assets/crossword-time-banner.webp" width="1100" height="366" alt="Crossword Time"></h1>
